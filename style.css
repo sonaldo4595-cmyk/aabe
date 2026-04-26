@@ -1,0 +1,38 @@
+
+
+body {
+  color: rgb(244, 106, 106);
+  font-family: Arial;
+  text-align: center;
+}
+
+
+nav {
+  background: green;
+  padding: 10px;
+}
+
+
+nav a {
+  color: white;
+  margin: 10px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.nav-img {
+  width: 25px;
+  vertical-align: middle;
+}
+footer{
+    background-color: blue;
+    color: white;
+}
+
+
+.bg-home { background: url('images/field.jpg'); background-size: cover; }
+.bg-about { background: url('images/stadium.jpg'); background-size: cover; }
+.bg-services { background: url('images/trainingbg.jpg'); background-size: cover; }
+.bg-gallery { background: url('images/crowd.jpg'); background-size: cover; }
+.bg-contact { background: url('images/ball.jpg'); background-size: cover; }SS
